@@ -1,0 +1,9 @@
+name: practice lab
+on: 
+  push:
+jobs:
+  server:
+    runs-on: ubuntu-latest
+    steps:
+      - name: step 1 - say hello
+        run: echo "hello from github action"  
