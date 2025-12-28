@@ -5,5 +5,9 @@ jobs:
   server:
     runs-on: ubuntu-latest
     steps:
-      - name: step 1 - say hello
-        run: echo "hello from github action"  
+      - name: show os info
+        run: uname -a
+      - name: show files
+        run: ls -a
+      - name: show current working directory
+        run: pwd
